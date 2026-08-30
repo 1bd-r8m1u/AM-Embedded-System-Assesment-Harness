@@ -1,4 +1,8 @@
-## this is mine (AM) not anyone elses.
+<details>
+  <summary>Click to reveal spoiler</summary>
+   --this is mine (AM) not anyone elses--
+</details>
+
 
 ## CSGR27 Electrical: embedded systems task
 
