@@ -78,3 +78,57 @@ PV doesn't change in any scenario, so there is no scenario-derived threshold I c
 
 Inverter fault_code is also 0 in every supplied scenario.
 Could still treat non-zero as a fault because the field clearly exists, but it isn't tested by the provided scenarios.
+
+## More findings
+
+Current test output now matches intended decision set.
+
+Notification vs buzzer:
+- Notification = user should be informed, but not necessarily immediate physical attention.
+- Buzzer = fault deserves immediate attention/check.
+- OFF = system cannot safely continue operating.
+
+Door:
+- Door alone -> system remains ON, notification + buzzer.
+- Door is treated as tamper/security event rather than electrical safety fault.
+- Door + another safety fault -> safety fault determines OFF.
+
+BMS:
+- Lost comms -> OFF + notification.
+- Stale data -> OFF + notification.
+- Cell voltage outside 3000-4200 mV -> OFF + notification.
+- High battery temperature -> OFF + notification + buzzer.
+
+Inverter:
+- Lost comms -> OFF + notification + buzzer.
+- Stale data -> OFF + notification.
+- Not running -> OFF.
+- Non-zero fault code -> OFF.
+
+Relay:
+- commanded_closed != feedback_closed -> OFF + notification + buzzer.
+- Stuck open and stuck closed are both covered by the same comparison.
+
+Grid:
+- absent -> OFF + notification + buzzer.
+- voltage outside chosen range -> OFF.
+- frequency outside 49-51 Hz -> OFF + notification + buzzer.
+
+PV:
+- Need to review separately. types.h only provides voltage/current.
+- No PV comms or timestamp exists, so cannot implement freshness/comms checks from provided data.
+
+Battery temperature sensor:
+- temp_c is currently checked.
+- valid field exists and needs a design decision.
+- If invalid means the reading cannot be trusted, it may need to be treated as a safety fault.
+
+Freshness:
+- read_system_time_ms() gives simulated current time.
+- 5000 ms is being used as the stale threshold.
+- Should compare current simulated time against last_update_ms rather than hard-code sim_time_ms.
+
+General:
+- Multiple simultaneous faults naturally produce OFF.
+- Outputs are accumulated independently from safety_fault.
+- System defaults to OFF and is only set ON when no safety fault exists.

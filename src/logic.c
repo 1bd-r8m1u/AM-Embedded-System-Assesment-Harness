@@ -18,7 +18,11 @@ SystemOutputs evaluate_system_state(BmsData bms, BatteryTempData batt_temp,
     }
 
     // Battery temperature
-    if (batt_temp.temp_c > 80.0f) {
+    if (!batt_temp.valid) {
+        safety_fault = true;
+        out.notification_flag = true;
+        out.buzzer_on = true;
+    } else if (batt_temp.temp_c > 80.0f) {
         safety_fault = true;
         out.notification_flag = true;
         out.buzzer_on = true;
