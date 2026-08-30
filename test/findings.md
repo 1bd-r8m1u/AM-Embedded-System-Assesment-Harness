@@ -55,3 +55,22 @@ For Door:
 
 For anything else:
  System_ON
+
+## Freshness / system time
+
+Theres no freshness measurement in envaluate_system_state
+
+obviously stale data should be based on the AGE of the data, and not whether the timestamp is below a fixed number, but how do i calculate that
+
+Nominal:
+- current time = 100000 ms
+- last update = 99950 ms
+- age = 50 ms
+
+Stale scenarios:
+- current time = 100000 ms
+- last update = 20000 ms
+- age = 80000 ms
+
+To-Do:
+Need to decide/confirm the stale threshold. A 5000 ms threshold would classify 50 ms as fresh and 80000 ms as stale.
