@@ -1,4 +1,6 @@
-# CSGR27 Electrical: embedded systems task
+## this is mine (AM) not anyone elses.
+
+## CSGR27 Electrical: embedded systems task
 
 See [`TASK.md`](TASK.md) for the full task description. This README covers what's in this repository, how to build/test it, and how to submit your work.
 
