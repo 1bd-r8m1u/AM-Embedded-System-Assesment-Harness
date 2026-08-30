@@ -72,5 +72,9 @@ Stale scenarios:
 - last update = 20000 ms
 - age = 80000 ms
 
-To-Do:
-Need to decide/confirm the stale threshold. A 5000 ms threshold would classify 50 ms as fresh and 80000 ms as stale.
+Done the thresholds; its all feeling light now
+
+PV doesn't change in any scenario, so there is no scenario-derived threshold I can justify for PV voltage/current.
+
+Inverter fault_code is also 0 in every supplied scenario.
+Could still treat non-zero as a fault because the field clearly exists, but it isn't tested by the provided scenarios.
