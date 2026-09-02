@@ -1,7 +1,8 @@
 <details>
   <summary>Click to reveal spoiler</summary>
    --this is mine (AM) not anyone elses--
-   -- Only File edited was logic.c; added was findings.md and summary.md --
+   || -- Only File edited was logic.c; added was findings.md and summary.md --
+   || -- Block Diagram is in /diagram --
 </details>
 
 
