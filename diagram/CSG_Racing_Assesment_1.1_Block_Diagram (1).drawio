@@ -1,0 +1,352 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="JNZ7lC5Ok-4Xrc0J3m3i">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pnfh-sD27gtDLC9dYnra-36" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=40;labelBackgroundColor=none;rounded=1;strokeWidth=2;" value="Tractive System Power Path" vertex="1">
+          <mxGeometry height="570" width="1403" x="-530" y="-869" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-51" parent="pnfh-sD27gtDLC9dYnra-36" style="swimlane;whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=1;" value="Tractive System Accumulator Container" vertex="1">
+          <mxGeometry height="300" width="530" x="50" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-60" edge="1" parent="pnfh-sD27gtDLC9dYnra-51" source="pnfh-sD27gtDLC9dYnra-47" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endArrow=none;endFill=0;dashed=1;labelBackgroundColor=none;fontColor=default;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="321" y="217" as="sourcePoint" />
+            <mxPoint x="367" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-61" connectable="0" parent="pnfh-sD27gtDLC9dYnra-60" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;rounded=1;" value="Parallel" vertex="1">
+          <mxGeometry relative="1" x="0.2366" y="-2" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-47" parent="pnfh-sD27gtDLC9dYnra-51" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;labelBackgroundColor=none;rounded=0;" value="Positive Main AIR" vertex="1">
+          <mxGeometry height="45" width="100" x="294" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-46" parent="pnfh-sD27gtDLC9dYnra-51" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;labelBackgroundColor=none;rounded=0;" value="Negative AIR" vertex="1">
+          <mxGeometry height="45" width="100" x="294" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-57" edge="1" parent="pnfh-sD27gtDLC9dYnra-51" source="pnfh-sD27gtDLC9dYnra-53" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-58" edge="1" parent="pnfh-sD27gtDLC9dYnra-51" source="pnfh-sD27gtDLC9dYnra-53" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-72" edge="1" parent="pnfh-sD27gtDLC9dYnra-51" source="pnfh-sD27gtDLC9dYnra-53" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-59">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-53" parent="pnfh-sD27gtDLC9dYnra-51" style="rounded=1;whiteSpace=wrap;html=1;direction=west;labelBackgroundColor=none;" value="High Voltage Disconnect" vertex="1">
+          <mxGeometry height="60" width="120" x="174" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-59" parent="pnfh-sD27gtDLC9dYnra-51" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="Pre-Charge Relay and Resistor" vertex="1">
+          <mxGeometry height="45" width="120" x="340" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-37" parent="pnfh-sD27gtDLC9dYnra-51" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="Accumulator&amp;nbsp;&lt;div&gt;(&lt;i&gt;32 LiFePO4 cells in series)&lt;/i&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="20" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-55" edge="1" parent="pnfh-sD27gtDLC9dYnra-51" source="pnfh-sD27gtDLC9dYnra-37" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-53" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-62" parent="pnfh-sD27gtDLC9dYnra-36" style="swimlane;whiteSpace=wrap;html=1;startSize=20;labelBackgroundColor=none;rounded=1;" value="Drive and Inverter Stage" vertex="1">
+          <mxGeometry height="220" width="420" x="790" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-66" edge="1" parent="pnfh-sD27gtDLC9dYnra-62" source="pnfh-sD27gtDLC9dYnra-63" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-65">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-67" connectable="0" parent="pnfh-sD27gtDLC9dYnra-66" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;rounded=1;" value="High Voltage AC" vertex="1">
+          <mxGeometry relative="1" x="0.1185" y="2" as="geometry">
+            <mxPoint x="-7" y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-69" edge="1" parent="pnfh-sD27gtDLC9dYnra-62" source="pnfh-sD27gtDLC9dYnra-63" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;dashed=1;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-68">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-63" parent="pnfh-sD27gtDLC9dYnra-62" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="Controller/Inverter" vertex="1">
+          <mxGeometry height="60" width="120" x="30" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-65" parent="pnfh-sD27gtDLC9dYnra-62" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="AC Electric Motors" vertex="1">
+          <mxGeometry height="60" width="120" x="240" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-68" parent="pnfh-sD27gtDLC9dYnra-62" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;" value="Discharge Circuit" vertex="1">
+          <mxGeometry height="60" width="120" x="47" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-73" edge="1" parent="pnfh-sD27gtDLC9dYnra-36" source="pnfh-sD27gtDLC9dYnra-46" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-63">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="703.14" y="155" />
+              <mxPoint x="703.14" y="175" />
+            </Array>
+            <mxPoint x="673" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-76" connectable="0" parent="pnfh-sD27gtDLC9dYnra-73" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;rounded=1;" value="High Voltage DC [-]" vertex="1">
+          <mxGeometry relative="1" x="-0.1935" y="2" as="geometry">
+            <mxPoint x="76" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-74" edge="1" parent="pnfh-sD27gtDLC9dYnra-36" source="pnfh-sD27gtDLC9dYnra-59" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-63">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-78" connectable="0" parent="pnfh-sD27gtDLC9dYnra-74" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;rounded=1;" value="High Voltage DC&lt;div&gt;Pre-Charge&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.6717" y="-2" as="geometry">
+            <mxPoint x="6" y="20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-75" edge="1" parent="pnfh-sD27gtDLC9dYnra-36" source="pnfh-sD27gtDLC9dYnra-47" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-63">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-77" connectable="0" parent="pnfh-sD27gtDLC9dYnra-75" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;rounded=1;" value="High Voltage DC [+]" vertex="1">
+          <mxGeometry relative="1" x="-0.1678" y="-1" as="geometry">
+            <mxPoint x="-9" y="12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-122" edge="1" parent="pnfh-sD27gtDLC9dYnra-36" source="pnfh-sD27gtDLC9dYnra-108" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;dashPattern=8 8;strokeWidth=2;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-90">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-79" parent="1" style="swimlane;whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=1;" value="Shutdown Curcuit" vertex="1">
+          <mxGeometry height="1230" width="310" x="1000" y="-1210" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-93" edge="1" parent="pnfh-sD27gtDLC9dYnra-79" source="pnfh-sD27gtDLC9dYnra-83" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-84" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-83" parent="pnfh-sD27gtDLC9dYnra-79" style="whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=1;" value="Low Voltage Measuring System" vertex="1">
+          <mxGeometry height="60" width="120" x="90" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="OmqPtpoClDxepjCymAvA-5" edge="1" parent="pnfh-sD27gtDLC9dYnra-79" source="pnfh-sD27gtDLC9dYnra-84" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="OmqPtpoClDxepjCymAvA-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-84" parent="pnfh-sD27gtDLC9dYnra-79" style="whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=1;" value="Tractive System Measuring System" vertex="1">
+          <mxGeometry height="60" width="120" x="90" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-85" parent="pnfh-sD27gtDLC9dYnra-79" style="whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=1;" value="Hoop E-Stops" vertex="1">
+          <mxGeometry height="60" width="120" x="90" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-87" parent="pnfh-sD27gtDLC9dYnra-79" style="whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=1;" value="Inertia Switch" vertex="1">
+          <mxGeometry height="60" width="120" x="90" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-89" parent="pnfh-sD27gtDLC9dYnra-79" style="whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=1;" value="IMD Relay" vertex="1">
+          <mxGeometry height="60" width="120" x="90" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-91" parent="pnfh-sD27gtDLC9dYnra-79" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;labelBackgroundColor=none;rounded=1;" value="AIR &amp;amp; Pre-Charge Cells&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="135" width="135" x="70" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-86" parent="pnfh-sD27gtDLC9dYnra-79" style="whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=1;" value="BOTS" vertex="1">
+          <mxGeometry height="60" width="120" x="90" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-95" edge="1" parent="pnfh-sD27gtDLC9dYnra-79" source="pnfh-sD27gtDLC9dYnra-85" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-86" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-96" edge="1" parent="pnfh-sD27gtDLC9dYnra-79" source="pnfh-sD27gtDLC9dYnra-86" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-87">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-90" parent="pnfh-sD27gtDLC9dYnra-79" style="whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=1;" value="AMS Relay" vertex="1">
+          <mxGeometry height="60" width="120" x="95" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-99" edge="1" parent="pnfh-sD27gtDLC9dYnra-79" source="pnfh-sD27gtDLC9dYnra-89" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-90">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-100" edge="1" parent="pnfh-sD27gtDLC9dYnra-79" source="pnfh-sD27gtDLC9dYnra-90" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-91">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-88" parent="pnfh-sD27gtDLC9dYnra-79" style="whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=1;" value="BSPD Relay" vertex="1">
+          <mxGeometry height="60" width="120" x="95" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-97" edge="1" parent="pnfh-sD27gtDLC9dYnra-79" source="pnfh-sD27gtDLC9dYnra-87" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-88">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-98" edge="1" parent="pnfh-sD27gtDLC9dYnra-79" source="pnfh-sD27gtDLC9dYnra-88" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-89">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OmqPtpoClDxepjCymAvA-4" edge="1" parent="pnfh-sD27gtDLC9dYnra-79" source="OmqPtpoClDxepjCymAvA-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="pnfh-sD27gtDLC9dYnra-85">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OmqPtpoClDxepjCymAvA-2" parent="pnfh-sD27gtDLC9dYnra-79" style="rounded=1;whiteSpace=wrap;html=1;" value="Cockpit E-Stop" vertex="1">
+          <mxGeometry height="50" width="120" x="90" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-101" edge="1" parent="1" source="pnfh-sD27gtDLC9dYnra-91" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;dashed=1;strokeWidth=2;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-46">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="930" y="-280.14" />
+              <mxPoint x="930" y="-510" />
+              <mxPoint x="120" y="-510" />
+              <mxPoint x="120" y="-650" />
+              <mxPoint x="-70" y="-650" />
+              <mxPoint x="-70" y="-700.86" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-106" connectable="0" parent="pnfh-sD27gtDLC9dYnra-101" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;rounded=1;" value="Magnetic Actuation" vertex="1">
+          <mxGeometry relative="1" x="-0.0573" y="6" as="geometry">
+            <mxPoint x="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-102" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;dashed=1;strokeWidth=2;dashPattern=8 8;labelBackgroundColor=none;fontColor=default;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="990" y="-192.4" />
+              <mxPoint x="990" y="-890" />
+              <mxPoint x="-20" y="-890" />
+            </Array>
+            <mxPoint x="1060.000000000006" y="-192.5" as="sourcePoint" />
+            <mxPoint x="-20" y="-587" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-105" connectable="0" parent="pnfh-sD27gtDLC9dYnra-102" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;rounded=1;" value="Magnetic Actuation" vertex="1">
+          <mxGeometry relative="1" x="0.1013" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-123" connectable="0" parent="pnfh-sD27gtDLC9dYnra-102" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;rounded=1;" value="Opens on Fault" vertex="1">
+          <mxGeometry relative="1" x="-0.1574" as="geometry">
+            <mxPoint x="-55" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-103" edge="1" parent="1" source="pnfh-sD27gtDLC9dYnra-91" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.625;entryY=1;entryDx=0;entryDy=0;dashed=1;strokeWidth=2;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-104" connectable="0" parent="pnfh-sD27gtDLC9dYnra-103" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;rounded=1;" value="Magnetic Actuation" vertex="1">
+          <mxGeometry relative="1" x="-0.0794" as="geometry">
+            <mxPoint x="-15" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-107" parent="1" style="swimlane;whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=1;strokeWidth=2;" value="Grounded Low Voltage System &amp;amp; Data" vertex="1">
+          <mxGeometry height="310" width="1090" x="-280" y="-1260" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-108" parent="pnfh-sD27gtDLC9dYnra-107" style="whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=1;" value="Accumulator Management System" vertex="1">
+          <mxGeometry height="60" width="170" x="150" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-109" parent="pnfh-sD27gtDLC9dYnra-107" style="whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=1;" value="Insulation Monitoring Device" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-110" parent="pnfh-sD27gtDLC9dYnra-107" style="whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=1;" value="Brake System Plausibility Device" vertex="1">
+          <mxGeometry height="60" width="120" x="650" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-116" edge="1" parent="pnfh-sD27gtDLC9dYnra-107" source="pnfh-sD27gtDLC9dYnra-110" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;dashed=1;strokeWidth=2;labelBackgroundColor=none;fontColor=default;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="340" />
+              <mxPoint x="610" y="340" />
+            </Array>
+            <mxPoint x="690" y="230.00000000000023" as="sourcePoint" />
+            <mxPoint x="610" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-117" connectable="0" parent="pnfh-sD27gtDLC9dYnra-116" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;rounded=1;" value="Monitors APPS &amp;amp; Brakes" vertex="1">
+          <mxGeometry relative="1" x="-0.0921" y="-1" as="geometry">
+            <mxPoint x="-4" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OmqPtpoClDxepjCymAvA-6" parent="pnfh-sD27gtDLC9dYnra-107" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="CAN Bus Network" vertex="1">
+          <mxGeometry height="120" width="120" x="510" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OmqPtpoClDxepjCymAvA-8" edge="1" parent="pnfh-sD27gtDLC9dYnra-107" source="OmqPtpoClDxepjCymAvA-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="pnfh-sD27gtDLC9dYnra-108">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="257.57" y="170" />
+              <mxPoint x="175" y="170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OmqPtpoClDxepjCymAvA-9" edge="1" parent="pnfh-sD27gtDLC9dYnra-107" source="OmqPtpoClDxepjCymAvA-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="pnfh-sD27gtDLC9dYnra-109">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="520" y="150" />
+              <mxPoint x="520" y="180" />
+              <mxPoint x="410" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-81" parent="pnfh-sD27gtDLC9dYnra-107" style="whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=1;" value="LV Battery / DC-DC Converter" vertex="1">
+          <mxGeometry height="60" width="120" x="900" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-114" edge="1" parent="1" source="pnfh-sD27gtDLC9dYnra-109" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;dashed=1;strokeWidth=2;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-63">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="150" y="-890" />
+              <mxPoint x="320" y="-890" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-115" connectable="0" parent="pnfh-sD27gtDLC9dYnra-114" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;rounded=1;" value="Monitors Isolation" vertex="1">
+          <mxGeometry relative="1" x="-0.2677" y="1" as="geometry">
+            <mxPoint x="-1" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-120" edge="1" parent="1" source="pnfh-sD27gtDLC9dYnra-109" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;dashPattern=8 8;strokeWidth=2;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-89">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="180" y="-910" />
+              <mxPoint x="1020" y="-910" />
+              <mxPoint x="1020" y="-410" />
+              <mxPoint x="1090" y="-410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-121" connectable="0" parent="pnfh-sD27gtDLC9dYnra-120" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;rounded=1;" value="Opens on Fault" vertex="1">
+          <mxGeometry relative="1" x="-0.0896" y="2" as="geometry">
+            <mxPoint y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-118" edge="1" parent="1" source="pnfh-sD27gtDLC9dYnra-110" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;dashed=1;dashPattern=8 8;strokeWidth=2;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-88">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="490" y="-930" />
+              <mxPoint x="1040" y="-930" />
+              <mxPoint x="1040" y="-505" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-119" connectable="0" parent="pnfh-sD27gtDLC9dYnra-118" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;rounded=1;" value="Opens on Fault" vertex="1">
+          <mxGeometry relative="1" x="-0.4023" y="-2" as="geometry">
+            <mxPoint x="-1" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-111" edge="1" parent="1" source="pnfh-sD27gtDLC9dYnra-108" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;dashed=1;strokeWidth=2;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-112" connectable="0" parent="pnfh-sD27gtDLC9dYnra-111" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;rounded=1;" value="Monitors Voltage &amp;amp; Temprature" vertex="1">
+          <mxGeometry relative="1" x="-0.1346" y="-4" as="geometry">
+            <mxPoint x="-13" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-124" edge="1" parent="1" source="pnfh-sD27gtDLC9dYnra-68" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.007;entryY=0.684;entryDx=0;entryDy=0;entryPerimeter=0;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-91">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-125" connectable="0" parent="pnfh-sD27gtDLC9dYnra-124" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;rounded=1;" value="Hardwired to trigger when SDC opens" vertex="1">
+          <mxGeometry relative="1" x="-0.1508" y="-1" as="geometry">
+            <mxPoint x="102" y="243" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OmqPtpoClDxepjCymAvA-11" edge="1" parent="1" source="OmqPtpoClDxepjCymAvA-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.394;entryY=0.114;entryDx=0;entryDy=0;entryPerimeter=0;" target="pnfh-sD27gtDLC9dYnra-63">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OmqPtpoClDxepjCymAvA-12" connectable="0" parent="OmqPtpoClDxepjCymAvA-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Torque Commands and Telemetry" vertex="1">
+          <mxGeometry relative="1" x="-0.402" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pnfh-sD27gtDLC9dYnra-92" edge="1" parent="1" source="pnfh-sD27gtDLC9dYnra-81" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;labelBackgroundColor=none;fontColor=default;" target="pnfh-sD27gtDLC9dYnra-83" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OmqPtpoClDxepjCymAvA-17" connectable="0" parent="pnfh-sD27gtDLC9dYnra-92" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Supplies 12V/24V Power to SDC" vertex="1">
+          <mxGeometry relative="1" x="0.3464" y="-3" as="geometry">
+            <mxPoint x="14" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OmqPtpoClDxepjCymAvA-13" parent="1" style="whiteSpace=wrap;html=1;" value="Cockpit Interface: Dashboard, R2D SIren, Ignition, APPS" vertex="1">
+          <mxGeometry height="60" width="120" x="-90" y="-1220" as="geometry" />
+        </mxCell>
+        <mxCell id="OmqPtpoClDxepjCymAvA-14" edge="1" parent="1" source="OmqPtpoClDxepjCymAvA-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="OmqPtpoClDxepjCymAvA-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OmqPtpoClDxepjCymAvA-15" parent="1" style="whiteSpace=wrap;html=1;" value="Data Logger" vertex="1">
+          <mxGeometry height="60" width="120" x="510" y="-1180" as="geometry" />
+        </mxCell>
+        <mxCell id="OmqPtpoClDxepjCymAvA-16" edge="1" parent="1" source="OmqPtpoClDxepjCymAvA-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="OmqPtpoClDxepjCymAvA-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
